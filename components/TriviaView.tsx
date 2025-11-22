@@ -1,3 +1,5 @@
+// ./components/TriviaView.tsx
+
 'use client';
 
 import { useState, useRef } from 'react';
